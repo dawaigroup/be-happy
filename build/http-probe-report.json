@@ -1,0 +1,42 @@
+{
+  "probe_time_utc": "2026-08-15T00:53:48.907093+00:00",
+  "server_base_url": "http://127.0.0.1:8000",
+  "book_id": "幸福之路",
+  "results": [
+    {
+      "url": "http://127.0.0.1:8000/books/%E5%B9%B8%E7%A6%8F%E4%B9%8B%E8%B7%AF/rss.xml",
+      "ok": true,
+      "status_code": 200,
+      "content_type": "text/xml",
+      "content_length": "7647",
+      "warnings": [],
+      "error": null,
+      "route": "rss",
+      "route_path": "/books/幸福之路/rss.xml"
+    },
+    {
+      "url": "http://127.0.0.1:8000/books/%E5%B9%B8%E7%A6%8F%E4%B9%8B%E8%B7%AF/rss-patreon.generated.xml",
+      "ok": true,
+      "status_code": 200,
+      "content_type": "text/xml",
+      "content_length": "7737",
+      "warnings": [],
+      "error": null,
+      "route": "member_rss",
+      "route_path": "/books/幸福之路/rss-patreon.generated.xml"
+    },
+    {
+      "url": "http://127.0.0.1:8000/books/%E5%B9%B8%E7%A6%8F%E4%B9%8B%E8%B7%AF/index.html",
+      "ok": true,
+      "status_code": 200,
+      "content_type": "text/html",
+      "content_length": "1626",
+      "warnings": [],
+      "error": null,
+      "route": "index",
+      "route_path": "/books/幸福之路/index.html"
+    }
+  ],
+  "failed_checks": [],
+  "all_ok": true
+}

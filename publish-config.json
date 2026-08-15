@@ -1,0 +1,13 @@
+{
+  "paths": {
+    "data_root": ".",
+    "toc_file": "0_toc.md"
+  },
+  "github": {
+    "owner": "dawaigroup",
+    "repo": "be-happy",
+    "remote_url": "git@github.com:dawaigroup/be-happy.git",
+    "pages_base_url": "https://dawaigroup.github.io/be-happy",
+    "default_branch": "main"
+  }
+}

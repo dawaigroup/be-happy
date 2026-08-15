@@ -1,0 +1,21 @@
+{
+  "run_at_utc": "2026-08-15T00:53:03.470848+00:00",
+  "manifest_valid": true,
+  "public_rss_valid": true,
+  "member_rss_valid": true,
+  "validation_mode": "strict",
+  "allowed_audio_mime_types": [
+    "audio/mp4",
+    "audio/mpeg"
+  ],
+  "validated_item_count": 5,
+  "new_items_this_run": 5,
+  "owner_email_configured": true,
+  "executor_receipt": {
+    "executor_name": "claude",
+    "selection_source": "config_default",
+    "override_reason": "config_default",
+    "skillset_version": "unversioned",
+    "policy_hash": "unversioned"
+  }
+}

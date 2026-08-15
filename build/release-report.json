@@ -1,0 +1,46 @@
+{
+  "run_at_utc": "2026-08-15T00:53:03.470848+00:00",
+  "config_file": "publish-config.json",
+  "data_root": ".",
+  "source_toc": "0_toc.md",
+  "source_rss_example": "rss-patreon.xml",
+  "chapter_count": 17,
+  "generated_items": 5,
+  "selected_chapter_ids": [
+    "ch001",
+    "ch002",
+    "ch003",
+    "ch004",
+    "ch005"
+  ],
+  "feed_total_item_count": 5,
+  "feed_chapter_ids": [
+    "ch001",
+    "ch002",
+    "ch003",
+    "ch004",
+    "ch005"
+  ],
+  "validated_mime_types": [
+    "audio/mp4",
+    "audio/mpeg"
+  ],
+  "owner_email_configured": true,
+  "release_ledger": "release\\release-ledger.json",
+  "release_ledger_entries": 5,
+  "executor_receipt": {
+    "executor_name": "claude",
+    "selection_source": "config_default",
+    "override_reason": "config_default",
+    "skillset_version": "unversioned",
+    "policy_hash": "unversioned"
+  },
+  "artifacts": [
+    "build/chapters.manifest.json",
+    "rss.xml",
+    "rss-patreon.generated.xml",
+    "index.html",
+    "build/validation-report.json",
+    "release/release-ledger.json"
+  ]
+}

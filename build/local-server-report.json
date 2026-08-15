@@ -1,0 +1,21 @@
+{
+  "server_start_time_utc": "2026-08-15T00:53:48.302501+00:00",
+  "server_base_url": "http://127.0.0.1:8000",
+  "book_id": "幸福之路",
+  "host": "127.0.0.1",
+  "port": 8000,
+  "serve_root": "C:\\workspace\\github\\audiobook\\repo\\幸福之路\\local-serve-root",
+  "served_book_ids": [
+    "幸福之路"
+  ],
+  "book_routes": {
+    "rss": "http://127.0.0.1:8000/books/%E5%B9%B8%E7%A6%8F%E4%B9%8B%E8%B7%AF/rss.xml",
+    "member_rss": "http://127.0.0.1:8000/books/%E5%B9%B8%E7%A6%8F%E4%B9%8B%E8%B7%AF/rss-patreon.generated.xml",
+    "index": "http://127.0.0.1:8000/books/%E5%B9%B8%E7%A6%8F%E4%B9%8B%E8%B7%AF/index.html"
+  },
+  "book_route_paths": {
+    "rss": "/books/幸福之路/rss.xml",
+    "member_rss": "/books/幸福之路/rss-patreon.generated.xml",
+    "index": "/books/幸福之路/index.html"
+  }
+}
