@@ -1,5 +1,5 @@
 {
-  "run_at_utc": "2026-08-15T00:53:03.470848+00:00",
+  "run_at_utc": "2026-08-22T04:32:26.598179+00:00",
   "manifest_valid": true,
   "public_rss_valid": true,
   "member_rss_valid": true,
@@ -8,9 +8,10 @@
     "audio/mp4",
     "audio/mpeg"
   ],
-  "validated_item_count": 5,
-  "new_items_this_run": 5,
+  "validated_item_count": 17,
+  "new_items_this_run": 0,
   "owner_email_configured": true,
+  "cover_configured": true,
   "executor_receipt": {
     "executor_name": "claude",
     "selection_source": "config_default",

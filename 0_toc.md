@@ -5,6 +5,7 @@ sentence_dir: chapters/sentences/
 chapter_audio: chapters/chapter_{03}.flac
 audiobook: audiobooks/幸福之路_chpt{03}.mp4
 rendition: m4a/幸福之路_c{03}.m4a
+cover: images/Image00000.jpg
 ---
 
 # 幸福之路

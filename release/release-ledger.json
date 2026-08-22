@@ -103,5 +103,257 @@
       "skillset_version": "unversioned",
       "policy_hash": "unversioned"
     }
+  },
+  "ch006": {
+    "chapter_id": "ch006",
+    "sequence_no": 6,
+    "release_batch_id": "batch-20260822T025218.100352+0000",
+    "included_in_public_feed": true,
+    "included_in_member_feed": true,
+    "last_generated_at_utc": "2026-08-22T02:52:18.100352+00:00",
+    "generation_count": 1,
+    "audio_path": "m4a/幸福之路_c006.m4a",
+    "mime_type": "audio/mp4",
+    "file_size_bytes": 13273089,
+    "content_hash": "33e6a1e8d9f52f58128497ca7f7b8ca05d8f8036d84efeedb751577706585f16",
+    "selected_item_index": 1,
+    "executor_receipt": {
+      "executor_name": "claude",
+      "selection_source": "config_default",
+      "override_reason": "config_default",
+      "skillset_version": "unversioned",
+      "policy_hash": "unversioned"
+    }
+  },
+  "ch007": {
+    "chapter_id": "ch007",
+    "sequence_no": 7,
+    "release_batch_id": "batch-20260822T025218.100352+0000",
+    "included_in_public_feed": true,
+    "included_in_member_feed": true,
+    "last_generated_at_utc": "2026-08-22T02:52:18.100352+00:00",
+    "generation_count": 1,
+    "audio_path": "m4a/幸福之路_c007.m4a",
+    "mime_type": "audio/mp4",
+    "file_size_bytes": 15305391,
+    "content_hash": "2dc692df67e199ebf89245e1dd876b62b565eb2e7647b61bf56aabe29fa751d0",
+    "selected_item_index": 2,
+    "executor_receipt": {
+      "executor_name": "claude",
+      "selection_source": "config_default",
+      "override_reason": "config_default",
+      "skillset_version": "unversioned",
+      "policy_hash": "unversioned"
+    }
+  },
+  "ch008": {
+    "chapter_id": "ch008",
+    "sequence_no": 8,
+    "release_batch_id": "batch-20260822T025218.100352+0000",
+    "included_in_public_feed": true,
+    "included_in_member_feed": true,
+    "last_generated_at_utc": "2026-08-22T02:52:18.100352+00:00",
+    "generation_count": 1,
+    "audio_path": "m4a/幸福之路_c008.m4a",
+    "mime_type": "audio/mp4",
+    "file_size_bytes": 14992756,
+    "content_hash": "3e68e7c8c87a462f201458415aa488404abe942c625e78aa281e6d497ceacbf1",
+    "selected_item_index": 3,
+    "executor_receipt": {
+      "executor_name": "claude",
+      "selection_source": "config_default",
+      "override_reason": "config_default",
+      "skillset_version": "unversioned",
+      "policy_hash": "unversioned"
+    }
+  },
+  "ch009": {
+    "chapter_id": "ch009",
+    "sequence_no": 9,
+    "release_batch_id": "batch-20260822T025218.100352+0000",
+    "included_in_public_feed": true,
+    "included_in_member_feed": true,
+    "last_generated_at_utc": "2026-08-22T02:52:18.100352+00:00",
+    "generation_count": 1,
+    "audio_path": "m4a/幸福之路_c009.m4a",
+    "mime_type": "audio/mp4",
+    "file_size_bytes": 14070329,
+    "content_hash": "8e8d0d9092f16af8288c552e66d31f714a66a0a3caf565147e5e97486256c52b",
+    "selected_item_index": 4,
+    "executor_receipt": {
+      "executor_name": "claude",
+      "selection_source": "config_default",
+      "override_reason": "config_default",
+      "skillset_version": "unversioned",
+      "policy_hash": "unversioned"
+    }
+  },
+  "ch010": {
+    "chapter_id": "ch010",
+    "sequence_no": 10,
+    "release_batch_id": "batch-20260822T025218.100352+0000",
+    "included_in_public_feed": true,
+    "included_in_member_feed": true,
+    "last_generated_at_utc": "2026-08-22T02:52:18.100352+00:00",
+    "generation_count": 1,
+    "audio_path": "m4a/幸福之路_c010.m4a",
+    "mime_type": "audio/mp4",
+    "file_size_bytes": 14895265,
+    "content_hash": "536f57f140036a3e19dac31b708cae2c739cc3435fd313d41810db3a363ffba0",
+    "selected_item_index": 5,
+    "executor_receipt": {
+      "executor_name": "claude",
+      "selection_source": "config_default",
+      "override_reason": "config_default",
+      "skillset_version": "unversioned",
+      "policy_hash": "unversioned"
+    }
+  },
+  "ch011": {
+    "chapter_id": "ch011",
+    "sequence_no": 11,
+    "release_batch_id": "batch-20260822T025218.100352+0000",
+    "included_in_public_feed": true,
+    "included_in_member_feed": true,
+    "last_generated_at_utc": "2026-08-22T02:52:18.100352+00:00",
+    "generation_count": 1,
+    "audio_path": "m4a/幸福之路_c011.m4a",
+    "mime_type": "audio/mp4",
+    "file_size_bytes": 17230310,
+    "content_hash": "154f929cda62c0beeebd3662dff4a133dfac376d51dbd34ada61c2ad58eb4bed",
+    "selected_item_index": 6,
+    "executor_receipt": {
+      "executor_name": "claude",
+      "selection_source": "config_default",
+      "override_reason": "config_default",
+      "skillset_version": "unversioned",
+      "policy_hash": "unversioned"
+    }
+  },
+  "ch012": {
+    "chapter_id": "ch012",
+    "sequence_no": 12,
+    "release_batch_id": "batch-20260822T025218.100352+0000",
+    "included_in_public_feed": true,
+    "included_in_member_feed": true,
+    "last_generated_at_utc": "2026-08-22T02:52:18.100352+00:00",
+    "generation_count": 1,
+    "audio_path": "m4a/幸福之路_c012.m4a",
+    "mime_type": "audio/mp4",
+    "file_size_bytes": 11183123,
+    "content_hash": "538ba6abfbbeeb67bc49bccad7a38c67f25b88ce0f7e3f117425b1c00d81fa05",
+    "selected_item_index": 7,
+    "executor_receipt": {
+      "executor_name": "claude",
+      "selection_source": "config_default",
+      "override_reason": "config_default",
+      "skillset_version": "unversioned",
+      "policy_hash": "unversioned"
+    }
+  },
+  "ch013": {
+    "chapter_id": "ch013",
+    "sequence_no": 13,
+    "release_batch_id": "batch-20260822T025218.100352+0000",
+    "included_in_public_feed": true,
+    "included_in_member_feed": true,
+    "last_generated_at_utc": "2026-08-22T02:52:18.100352+00:00",
+    "generation_count": 1,
+    "audio_path": "m4a/幸福之路_c013.m4a",
+    "mime_type": "audio/mp4",
+    "file_size_bytes": 21335862,
+    "content_hash": "b1e83bae417278e6bbc10ea4eb803d60e11f329e1a84680a9382ccf011b2c8fc",
+    "selected_item_index": 8,
+    "executor_receipt": {
+      "executor_name": "claude",
+      "selection_source": "config_default",
+      "override_reason": "config_default",
+      "skillset_version": "unversioned",
+      "policy_hash": "unversioned"
+    }
+  },
+  "ch014": {
+    "chapter_id": "ch014",
+    "sequence_no": 14,
+    "release_batch_id": "batch-20260822T025218.100352+0000",
+    "included_in_public_feed": true,
+    "included_in_member_feed": true,
+    "last_generated_at_utc": "2026-08-22T02:52:18.100352+00:00",
+    "generation_count": 1,
+    "audio_path": "m4a/幸福之路_c014.m4a",
+    "mime_type": "audio/mp4",
+    "file_size_bytes": 10952707,
+    "content_hash": "0fec4ef0d8d9446a59309505155d35cb5cbcc5bc16fdd4e4fe054f2eb5674cc0",
+    "selected_item_index": 9,
+    "executor_receipt": {
+      "executor_name": "claude",
+      "selection_source": "config_default",
+      "override_reason": "config_default",
+      "skillset_version": "unversioned",
+      "policy_hash": "unversioned"
+    }
+  },
+  "ch015": {
+    "chapter_id": "ch015",
+    "sequence_no": 15,
+    "release_batch_id": "batch-20260822T025218.100352+0000",
+    "included_in_public_feed": true,
+    "included_in_member_feed": true,
+    "last_generated_at_utc": "2026-08-22T02:52:18.100352+00:00",
+    "generation_count": 1,
+    "audio_path": "m4a/幸福之路_c015.m4a",
+    "mime_type": "audio/mp4",
+    "file_size_bytes": 10716926,
+    "content_hash": "1455e11fa08f93c40536ebe3ff402414a9b9a8b72713ad08f5ab9c11861cb7dd",
+    "selected_item_index": 10,
+    "executor_receipt": {
+      "executor_name": "claude",
+      "selection_source": "config_default",
+      "override_reason": "config_default",
+      "skillset_version": "unversioned",
+      "policy_hash": "unversioned"
+    }
+  },
+  "ch016": {
+    "chapter_id": "ch016",
+    "sequence_no": 16,
+    "release_batch_id": "batch-20260822T025218.100352+0000",
+    "included_in_public_feed": true,
+    "included_in_member_feed": true,
+    "last_generated_at_utc": "2026-08-22T02:52:18.100352+00:00",
+    "generation_count": 1,
+    "audio_path": "m4a/幸福之路_c016.m4a",
+    "mime_type": "audio/mp4",
+    "file_size_bytes": 10621252,
+    "content_hash": "5e2d391baccf68d9f6a3131de81bc2e8d868a2777861308f66aec6af96af0506",
+    "selected_item_index": 11,
+    "executor_receipt": {
+      "executor_name": "claude",
+      "selection_source": "config_default",
+      "override_reason": "config_default",
+      "skillset_version": "unversioned",
+      "policy_hash": "unversioned"
+    }
+  },
+  "ch017": {
+    "chapter_id": "ch017",
+    "sequence_no": 17,
+    "release_batch_id": "batch-20260822T025218.100352+0000",
+    "included_in_public_feed": true,
+    "included_in_member_feed": true,
+    "last_generated_at_utc": "2026-08-22T02:52:18.100352+00:00",
+    "generation_count": 1,
+    "audio_path": "m4a/幸福之路_c017.m4a",
+    "mime_type": "audio/mp4",
+    "file_size_bytes": 7236101,
+    "content_hash": "73fd07edd87998f9ad765305ad1820549527e29f2c16e302fd18980ccc6cf02e",
+    "selected_item_index": 12,
+    "executor_receipt": {
+      "executor_name": "claude",
+      "selection_source": "config_default",
+      "override_reason": "config_default",
+      "skillset_version": "unversioned",
+      "policy_hash": "unversioned"
+    }
   }
 }

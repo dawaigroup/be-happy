@@ -1,5 +1,5 @@
 {
-  "probe_time_utc": "2026-08-15T00:53:48.907093+00:00",
+  "probe_time_utc": "2026-08-22T04:30:06.180912+00:00",
   "server_base_url": "http://127.0.0.1:8000",
   "book_id": "幸福之路",
   "results": [
@@ -8,7 +8,7 @@
       "ok": true,
       "status_code": 200,
       "content_type": "text/xml",
-      "content_length": "7647",
+      "content_length": "24222",
       "warnings": [],
       "error": null,
       "route": "rss",
@@ -19,7 +19,7 @@
       "ok": true,
       "status_code": 200,
       "content_type": "text/xml",
-      "content_length": "7737",
+      "content_length": "24528",
       "warnings": [],
       "error": null,
       "route": "member_rss",
@@ -30,7 +30,7 @@
       "ok": true,
       "status_code": 200,
       "content_type": "text/html",
-      "content_length": "1626",
+      "content_length": "3765",
       "warnings": [],
       "error": null,
       "route": "index",

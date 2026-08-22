@@ -1,2 +1,7 @@
 local-serve-root/
 *.pyc
+/*.bak*
+/chapters
+/shorts
+/stage.json
+/*.epub
